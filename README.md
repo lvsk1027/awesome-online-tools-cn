@@ -189,6 +189,7 @@
 
 | 工具 | 说明 |
 | --- | --- |
+| [GradeCalculator.top](https://gradecalculator.top/) | 根据各项成绩及权重算出总评，也可按目标成绩反推期末考试所需分数，无需注册。 |
 | [百分比计算器](https://toolax.cn/tools/percent) | 占比、增减百分比、求某数百分比，输入即时出结果 |
 | [BMI计算器](https://toolax.cn/tools/bmi) | 计算BMI指数和健康评估，查看建议体重范围 |
 | [个税计算器](https://toolax.cn/tools/tax) | 计算工资五险一金和个人所得税，支持专项扣除 |
