@@ -204,6 +204,7 @@
 
 | 工具 | 说明 |
 | --- | --- |
+| [SpinWheelSocial](https://spinwheelsocial.com/) | 在浏览器中导入名单并转动抽选转盘，支持保存和分享课堂活动，无需注册。 |
 | [计算器](https://toolax.cn/tools/calculator) | 科学计算、实时运算与历史记录 |
 | [二维码生成](https://toolax.cn/tools/qr) | 文本、网址、WIFI、名片等，可加 Logo 与配色 |
 | [二维码解析](https://toolax.cn/tools/qr-read) | 上传图片识别二维码内容，支持复制结果 |
