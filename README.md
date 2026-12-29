@@ -38,6 +38,7 @@
 
 | 工具 | 说明 |
 | --- | --- |
+| [PassApprove](https://passapprove.com/) | 在浏览器本地检查证件照的人脸位置、裁剪范围和排版，在线检查与预览免费，导出无水印文件需付费。 |
 | [图片编辑器](https://toolax.cn/tools/image-editor) | 多元素画布编辑、模板素材、PSD 导入与作品导出 |
 | [图片压缩](https://toolax.cn/tools/image-compress) | 压缩 JPEG、PNG、WebP、GIF、SVG，浏览器本地处理 |
 | [图片转换](https://toolax.cn/tools/image-convert) | HEIC、JPG、PNG、WebP、GIF、TIFF、AVIF 等格式互转 |
