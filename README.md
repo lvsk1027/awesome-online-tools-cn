@@ -75,6 +75,7 @@
 
 | 工具 | 说明 |
 | --- | --- |
+| [SoundboardTap](https://soundboardtap.com/) | 用键盘触发自定义音效板上的提示音，将单个合成音效导出为 WAV，无需上传音频。 |
 | [视频压缩](https://toolax.cn/tools/video-compress) | 本地压缩视频，可调分辨率、帧率、音轨与画质 |
 | [浏览器录屏](https://toolax.cn/tools/screen-recorder) | 录屏幕 / 摄像头，支持画中画与麦克风，参数可调 |
 | [视频裁剪](https://toolax.cn/tools/video-crop) | 按像素裁剪视频画面区域 |
